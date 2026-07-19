@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 <br> I'm currently working on:<br>Real-Time project that is related to AI and Python <br><br>👯 I'm looking to collaborate on:<br>AI/ML, Computer Vision, Python and Full-Stack Development projects.<br><br>🤝 I'm looking for help with:<br>LLMOps, Generative AI, Cloud Deployment.<br><br>🌱 I'm currently learning:<br>LLM, Software Testing, and Advanced Python.<br><br>💬 Ask me about:<br>Python, Machine Learning, Computer Vision, OpenCV, YOLOv8, MediaPipe, Data Structures & Algorithms and AI project development.
+<br> 🔭 I'm currently working on:<br>Real-Time project that is related to AI and Python <br><br>👯 I'm looking to collaborate on:<br>AI/ML, Computer Vision, Python and Full-Stack Development projects.<br><br>🤝 I'm looking for help with:<br>LLMOps, Generative AI, Cloud Deployment.<br><br>🌱 I'm currently learning:<br>LLM, Software Testing, and Advanced Python.<br><br>💬 Ask me about:<br>Python, Machine Learning, Computer Vision, OpenCV, YOLOv8, MediaPipe, Data Structures & Algorithms and AI project development.
 
 
 ## 🌐 Socials:
